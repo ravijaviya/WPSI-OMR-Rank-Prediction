@@ -45,7 +45,7 @@ def initialize_private_modules():
 initialize_private_modules()
 
 # 2. Import the unified runner
-from main_runner import start_app
+from main_runner_v2 import start_app
 
 # 3. Launch!
 start_app()
